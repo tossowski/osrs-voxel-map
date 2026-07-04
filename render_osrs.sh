@@ -1,0 +1,1 @@
+python voxelize_osrs.py --region-rect 4129 15680 --o full_map --render-every 5 --block-size 8 --exporter-dir /mnt/c/Users/tosso/OneDrive/Desktop/osrs-environment-exporter-2.7.0/osrs-environment-exporter-2.7.0 --export-root /mnt/c/Users/tosso/OneDrive/Desktop/osrs-environment-exporter-2.7.0/output --cache-dir caches/2026-06-30-rev239-2 --region-voxels 300 --jobs 1 --ao --aa 2

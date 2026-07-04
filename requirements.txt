@@ -1,0 +1,13 @@
+numpy>=1.20
+Pillow>=9.0
+trimesh>=4.0
+tqdm
+
+# Optional, only needed by the legacy worldedit/util.py palette (HSV->Lab KDTree):
+# scipy
+# colorspacious
+
+# Optional, only needed for extra model formats:
+# pycollada            # .dae / .zae (Collada)
+# pyassimp             # .fbx, .3ds, .x3d, .blend, ... (also needs the system
+#                      # 'assimp' library: apt install libassimp-dev / brew install assimp)

@@ -1,0 +1,44 @@
+# --- Generated interactive maps / build output (not source) ---
+full_map/
+osrs/
+lumbridge/
+output/
+output_osrs/
+*_map/
+tiles/
+.voxel_chunks/
+
+# --- Large model / asset inputs (not source) ---
+Great White Shark/
+runescape-gielinor-osrs/
+CubicChunksMapViewer/
+
+# --- Game caches (never commit) ---
+caches/
+*.dat2
+xteas.json
+
+# --- Cubic Chunks region binaries (voxelmc/data/default.3dr is force-added) ---
+*.3dr
+*.3dr.gz
+
+# --- Legacy worldedit generated voxel dumps / binaries (keep only the .py source) ---
+worldedit/*.txt
+worldedit/defaultworld.zip
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+
+# --- Notebooks ---
+.ipynb_checkpoints/
+
+# --- Editor / OS ---
+.DS_Store
+Thumbs.db
